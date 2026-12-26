@@ -1,0 +1,7 @@
+{
+  "FullName": "AsaTeleport",
+  "Description": "Teleport a survivor to a configured world position and show current XYZ coordinates.",
+  "Version": 1.0,
+  "MinApiVersion": 2.11,
+  "Dependencies": []
+}

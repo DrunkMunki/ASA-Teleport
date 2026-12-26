@@ -1,0 +1,10 @@
+{
+  "sender": "Server",
+  "teleport": "/tp",
+  "location": "/loc",
+  "coordinate": {
+    "x": -255769.109,
+    "y": 237737.828,
+    "z": -10954.264
+  }
+}
